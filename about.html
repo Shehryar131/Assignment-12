@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | MediCare Central</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-left">
+            <button id="menu-toggle" class="menu-button" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+                <span class="menu-text">MENU</span>
+            </button>
+        </div>
+        <div class="header-center">
+            <div href="#" class="logo"><i class="fas fa-plus-square"></i> MediCare <strong>Central</strong></div>
+        </div>
+        <div class="header-right">
+            <a class='btn-primary' href='appointment.html'>Book Appointment</a>
+        </div>
+    </header>
+    <nav id="off-canvas-menu" class="off-canvas main-nav">
+        <div class="menu-header">
+            <button id="close-main-menu" class="close-button" aria-label="Close Menu"><i
+                    class="fas fa-times"></i></button>
+        </div>
+        <div id="user-info-section" class="user-info-section">
+            <img src="./assets/favicon.ico" alt="User Avatar" class="user-avatar">
+            <div class="user-info">
+                <div id="user-name" class="user-name">Guest User</div>
+                <div id="user-email" class="user-email">Please log in or sign up.</div>
+            </div>
+        </div>
+        <ul class="main-menu-list">
+            <li id="appointment-li" class="user-section-link" style="display: none;"><a href='appointment.html'><i
+                        class="fas fa-clipboard-list"></i>My Appointments</a>
+            </li>
+            <li><a href='index.html'><i class="fas fa-home"></i>Home</a></li>
+            <li><a href='specialties.html'><i class="fa-solid fa-stethoscope"></i>Doctors & Specs</a></li>
+            <li><a href='service.html'><i class="fa-solid fa-gear"></i>Services</a></li>
+            <li><a class='active' href='about.html'><i class="fas fa-info-circle"></i>About Us</a></li>
+            <li><a href='contact.html'><i class="fas fa-headset"></i> Contact</a></li>
+        </ul>
+
+        <div id="auth-footer" class="auth-footer">
+            <a class='auth-footer-link login-link' href='/login' id='login-link'><i
+                    class="fas fa-sign-in-alt"></i>Login / Sign Up</a>
+            <a id="signout-link" class="auth-footer-link signout-link" style="display: none;"><i
+                    class="fas fa-sign-out-alt"></i> Sign Out</a>
+        </div>
+    </nav>
+    <div id="overlay" class="overlay"></div>
+    
+    <main class="about-main-content">
+        <div class="container">
+            <h2 class="section-title">🏥 About MediCare Central</h2>
+            <p class="section-intro-about">Since 2015, we have been dedicated to providing comprehensive and compassionate healthcare services, focusing on clinical excellence and patient-centered care.</p>
+
+            <section class="about-vision-mission">
+                <div class="vision-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Our Mission</h3>
+                    <p>To deliver exceptional healthcare outcomes with an unwavering commitment to quality, patient safety, and personalized treatment plans for every individual.</p>
+                </div>
+                <div class="vision-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Our Vision</h3>
+                    <p>To be the leading hospital in the region, recognized for its innovative medical technologies, expert staff, and a truly caring environment that promotes holistic wellness.</p>
+                </div>
+            </section>
+            <div class="divider"></div>
+
+            <section class="about-feature-block">
+                <div class="feature-content">
+                    <h3>Patient-Centric Approach</h3>
+                    <p>At MediCare Central, you are at the heart of everything we do. Our approach integrates all aspects of your health—physical, emotional, and psychological—to provide care that is tailored specifically to you.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i>Personalized Care from specialists.</li>
+                        <li><i class="fas fa-check-circle"></i>24/7 Support and dedicated nursing staff.</li>
+                        <li><i class="fas fa-check-circle"></i>Seamless Coordination across all departments.</li>
+                    </ul>
+                </div>
+                <div class="feature-image-wrapper">
+                    <iframe class="feature-image" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.238407481691!2d-122.41941568468165!3d37.77492977975936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064a3d4d7e7%3A0x1a7f0e6c7c0b2f5!2sGolden%20Gate%20Bridge!5e0!3m2!1sen!2sus!4v1678888888888!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <section class="about-values">
+                <h3 class="values-title">Core Values that Guide Us</h3>
+                <div class="value-grid">
+                    <div class="value-item">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h4>Compassion</h4>
+                        <p>We treat every patient with empathy, respect, and dignity, recognizing the vulnerability in illness.</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-star-of-life"></i>
+                        <h4>Excellence</h4>
+                        <p>We strive for the highest clinical outcomes through continuous training and the adoption of cutting-edge practices.</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Integrity</h4>
+                        <p>We operate with transparency, honesty, and uphold the strongest ethical standards in all our actions.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">MediCare Central</div>
+                <p>Committed to providing the highest standards of healthcare excellence and compassion. Your trusted
+                    partner in health.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href='about.html'>About Us</a></li>
+                    <li><a href='contact.html'>Contact</a></li>
+                    <li><a href='service.html'>Services</a></li>
+                    <li><a href='specialties.html'>Meet the Doctors</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="footer-col footer-contact">
+                <h4>Contact & Location</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Health Ave, Wellness City, 90210</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@medicarecentral.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Social Links</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i>Facebook</a>
+                    <a href="#"><i class="fab fa-twitter"></i>Twitter</a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i>Linkedin</a>
+                    <a href="#"><i class="fab fa-instagram"></i>Instagram</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 MediCare Central Hospital. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+
+</html>

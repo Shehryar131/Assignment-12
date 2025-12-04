@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MediCare Central</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-left">
+            <button id="menu-toggle" class="menu-button" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+                <span class="menu-text">MENU</span>
+            </button>
+        </div>
+        <div class="header-center">
+            <div href="#" class="logo"><i class="fas fa-plus-square"></i> MediCare <strong>Central</strong></div>
+        </div>
+        <div class="header-right">
+            <a class='btn-primary' href='appointment.html'>Book Appointment</a>
+        </div>
+    </header>
+    <nav id="off-canvas-menu" class="off-canvas main-nav">
+        <div class="menu-header">
+            <button id="close-main-menu" class="close-button" aria-label="Close Menu"><i
+                    class="fas fa-times"></i></button>
+        </div>
+        <div id="user-info-section" class="user-info-section">
+            <img src="./assets/favicon.ico" alt="User Avatar" class="user-avatar">
+            <div class="user-info">
+                <div id="user-name" class="user-name">Guest User</div>
+                <div id="user-email" class="user-email">Please log in or sign up.</div>
+            </div>
+        </div>
+        <ul class="main-menu-list">
+            <li id="appointment-li" class="user-section-link" style="display: none;"><a href='appointment.html'><i
+                        class="fas fa-clipboard-list"></i>My Appointments</a>
+            </li>
+            <li><a href='index.html'><i class="fas fa-home"></i>Home</a></li>
+            <li><a href='specialties.html'><i class="fa-solid fa-stethoscope"></i>Doctors & Specs</a></li>
+            <li><a href='service.html'><i class="fa-solid fa-gear"></i>Services</a></li>
+            <li><a href='about.html'><i class="fas fa-info-circle"></i>About Us</a></li>
+            <li><a class='active' href='contact.html'><i class="fas fa-headset"></i> Contact</a></li>
+            
+        </ul>
+
+        <div id="auth-footer" class="auth-footer">
+            <a class='auth-footer-link login-link' href='/login' id='login-link'><i
+                    class="fas fa-sign-in-alt"></i>Login / Sign Up</a>
+            <a id="signout-link" class="auth-footer-link signout-link" style="display: none;"><i
+                    class="fas fa-sign-out-alt"></i> Sign Out</a>
+        </div>
+    </nav>
+    <div id="overlay" class="overlay"></div>
+
+    <main class="contact-main-content">
+        <div class="container contact-grid-container">
+            <div class="contact-form-col">
+                <h2 class="section-title contact-title">Get In Touch With Us</h2>
+                <p class="section-intro-contact">Have a question? Fill out the form below, and our dedicated team will get back to you within 24 hours.</p>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="input-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="e.g., patient@example.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Select a subject...</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Billing Question">Billing Question</option>
+                            <option value="Appointment Change">Appointment Change</option>
+                            <option value="Feedback">Feedback</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Type your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn contact-submit-btn">Send Message</button>
+                    <p class="note">For medical emergencies, please call <b>(555) 911</b> immediately.</p>
+                </form>
+                <div id="formMessage" class="form-message" style="margin-top: 20px;"></div>
+            </div>
+
+            <div class="contact-info-col">
+                <h3 class="info-title">Reach Us Directly</h3>
+                <div class="info-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h4>Emergency Line (24/7)</h4>
+                    <a href="tel:5551234567">(555) 123-4567</a>
+                    <p>Call for immediate assistance.</p>
+                </div>
+
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Our Location</h4>
+                    <address>123 Health Ave, Wellness City, 90210</address>
+                    <a href="#" class="btn-secondary-link">Get Directions</a>
+                </div>
+
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hospital Hours</h4>
+                    <p><strong>Emergency:</strong> Open 24 Hours</p>
+                    <p><strong>Admin:</strong> Mon - Fri: 8:00 AM - 5:00 PM</p>
+                </div>
+                
+                <div class="contact-map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.238407481691!2d-122.41941568468165!3d37.77492977975936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064a3d4d7e7%3A0x1a7f0e6c7c0b2f5!2sGolden%20Gate%20Bridge!5e0!3m2!1sen!2sus!4v1678888888888!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">MediCare Central</div>
+                <p>Committed to providing the highest standards of healthcare excellence and compassion. Your trusted
+                    partner in health.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                     <li><a href='about.html'>About Us</a></li>
+                    <li><a href='contact.html'>Contact</a></li>
+                    <li><a href='service.html'>Services</a></li>
+                    <li><a href='specialties.html'>Meet the Doctors</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="footer-col footer-contact">
+                <h4>Contact & Location</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Health Ave, Wellness City, 90210</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@medicarecentral.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Social Links</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i>Facebook</a>
+                    <a href="#"><i class="fab fa-twitter"></i>Twitter</a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i>Linkedin</a>
+                    <a href="#"><i class="fab fa-instagram"></i>Instagram</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 MediCare Central Hospital. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>
